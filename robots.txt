@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sjultra.github.io/wwwdrevilo/sitemap.xml
+Sitemap: https://www.drevilo.net/sitemap.xml
